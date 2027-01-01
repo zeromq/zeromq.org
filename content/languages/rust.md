@@ -44,3 +44,25 @@ cargo add zeromq
 [dependencies]
 zeromq = "0.3.5"
 ```
+
+## bitcoin2050-zmtp - ZMTP 3.1 in Rust, without libzmq
+
+Speaks the NULL mechanism only: no PLAIN and no CURVE.
+
+| Github   | https://github.com/bitcoin-2050/zmtp                    |
+|----------|---------------------------------------------------------|
+| Crate    | https://crates.io/crates/bitcoin2050-zmtp               |
+| Docs     | https://docs.rs/bitcoin2050-zmtp                        |
+
+### Installation
+
+#### Via cargo add:
+```bash
+cargo add bitcoin2050-zmtp
+```
+
+#### Via Cargo.toml file:
+```toml
+[dependencies]
+bitcoin2050-zmtp = "1.0.0"
+```
